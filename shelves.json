@@ -1120,7 +1120,7 @@
    "title": "God of War II"
   },
   {
-   "count": 55,
+   "count": 56,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1265,7 +1265,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797271617,
+ "generated_at": 1797272700,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -24680,6 +24680,11 @@
   ],
   "ryujin_suffers": [
    [
+    112,
+    1797271701,
+    "2026-12-14"
+   ],
+   [
     121,
     1790011156,
     "2026-09-21"
@@ -34904,10 +34909,10 @@
   "art_box": 132,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 6588,
+  "entries": 6589,
   "first_ts": 1788197811,
   "games": 133,
-  "last_ts": 1797271218,
+  "last_ts": 1797271701,
   "platforms": 34,
   "viewers": 344
  },
