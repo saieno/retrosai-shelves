@@ -304,6 +304,7 @@
   "tinycavegoblin": "https://static-cdn.jtvnw.net/jtv_user_pictures/6448de59-96f3-4cec-b85f-d26210b21412-profile_image-300x300.jpeg",
   "tiwaz_rebel": "https://static-cdn.jtvnw.net/jtv_user_pictures/32991434-63eb-4b04-bf84-81d3e82896c5-profile_image-300x300.png",
   "tjayrocket": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff9450b0-2eaa-4b43-83dc-76f8986224ed-profile_image-300x300.png",
+  "toasty_mcboost": "https://static-cdn.jtvnw.net/jtv_user_pictures/cb422992-07a7-4429-9f40-9e3eab2e4000-profile_image-300x300.png",
   "trainerzeek": "https://static-cdn.jtvnw.net/jtv_user_pictures/9f00b7e5-4053-4dda-8951-9360da1b2516-profile_image-300x300.jpeg",
   "trapunzelxxx": "https://static-cdn.jtvnw.net/jtv_user_pictures/13a0d9e3-ac3e-4ba0-9786-052fc61046f0-profile_image-300x300.png",
   "trashcat_heckin_chonker": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png",
@@ -1123,7 +1124,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 60,
+   "count": 65,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1268,7 +1269,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797273500,
+ "generated_at": 1797274500,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -9923,6 +9924,11 @@
   ],
   "ftakano": [
    [
+    112,
+    1797273512,
+    "2026-12-14"
+   ],
+   [
     107,
     1790185145,
     "2026-09-23"
@@ -10719,6 +10725,11 @@
    ]
   ],
   "ginger_tech_": [
+   [
+    112,
+    1797274357,
+    "2026-12-14"
+   ],
    [
     91,
     1789170229,
@@ -25548,6 +25559,11 @@
   ],
   "scytheblade234": [
    [
+    112,
+    1797274237,
+    "2026-12-14"
+   ],
+   [
     107,
     1790185145,
     "2026-09-23"
@@ -26697,6 +26713,11 @@
    ]
   ],
   "shinyyesi": [
+   [
+    112,
+    1797274116,
+    "2026-12-14"
+   ],
    [
     36,
     1791564093,
@@ -33318,6 +33339,13 @@
     "2026-08-31"
    ]
   ],
+  "toasty_mcboost": [
+   [
+    112,
+    1797274357,
+    "2026-12-14"
+   ]
+  ],
   "trainerzeek": [
    [
     35,
@@ -34934,12 +34962,12 @@
   "art_box": 133,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6593,
+  "entries": 6598,
   "first_ts": 1788197811,
   "games": 133,
-  "last_ts": 1797273392,
+  "last_ts": 1797274357,
   "platforms": 34,
-  "viewers": 345
+  "viewers": 346
  },
  "tagline": "Every game you were in the room for."
 }
