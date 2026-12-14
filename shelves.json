@@ -171,6 +171,7 @@
   "lightningedge": "https://static-cdn.jtvnw.net/jtv_user_pictures/c6b0a6ee-9328-411e-8152-121eddbfeb87-profile_image-300x300.png",
   "lilpockivt": "https://static-cdn.jtvnw.net/jtv_user_pictures/40cbcdde-77d1-4836-bebc-bc7f299e2945-profile_image-300x300.png",
   "littlecynic": "https://static-cdn.jtvnw.net/jtv_user_pictures/fed587b0-af27-404f-809f-5070b3368e50-profile_image-300x300.png",
+  "lordcrisp603": "https://static-cdn.jtvnw.net/jtv_user_pictures/lordcrisp603-profile_image-39e6699f1e74b7c9-300x300.jpeg",
   "lordseliph": "https://static-cdn.jtvnw.net/jtv_user_pictures/b8e0667e-eb1b-403d-a51d-59f7a8aad838-profile_image-300x300.png",
   "loreaxe253": "https://static-cdn.jtvnw.net/jtv_user_pictures/34b8c382-bbbc-4058-86c0-c9b870430ac6-profile_image-300x300.png",
   "ls_sandy": "https://static-cdn.jtvnw.net/jtv_user_pictures/5e81a8ec-e3d3-439e-867e-64c31bba5f8b-profile_image-300x300.png",
@@ -1127,7 +1128,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 83,
+   "count": 85,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1279,7 +1280,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797278100,
+ "generated_at": 1797278817,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -7169,6 +7170,11 @@
    ]
   ],
   "dedizen": [
+   [
+    112,
+    1797278581,
+    "2026-12-14"
+   ],
    [
     9,
     1790186873,
@@ -16676,6 +16682,13 @@
     85,
     1789153254,
     "2026-09-11"
+   ]
+  ],
+  "lordcrisp603": [
+   [
+    112,
+    1797278460,
+    "2026-12-14"
    ]
   ],
   "lordseliph": [
@@ -35253,12 +35266,12 @@
   "art_box": 134,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6653,
+  "entries": 6655,
   "first_ts": 1788197811,
   "games": 134,
-  "last_ts": 1797277856,
+  "last_ts": 1797278581,
   "platforms": 34,
-  "viewers": 349
+  "viewers": 350
  },
  "tagline": "Every game you were in the room for."
 }
