@@ -122,6 +122,7 @@
   "henryhjr": "https://static-cdn.jtvnw.net/jtv_user_pictures/089f12d2-92df-45c6-9363-c7429b500133-profile_image-300x300.jpeg",
   "heroxherotv": "https://static-cdn.jtvnw.net/jtv_user_pictures/e9dcdabf-547a-4b20-9cc6-eabc1fcf573b-profile_image-300x300.png",
   "heyitsmetonid": "https://static-cdn.jtvnw.net/jtv_user_pictures/d99a896c-2e88-4892-9406-b503aa1cf47a-profile_image-300x300.png",
+  "hofnpopper": "https://static-cdn.jtvnw.net/jtv_user_pictures/e52813bc-6104-444a-b9d3-c2cc2827afac-profile_image-300x300.png",
   "holidayroadwarrior": "https://static-cdn.jtvnw.net/jtv_user_pictures/430521d6-fb15-4122-854f-67d8698c3797-profile_image-300x300.png",
   "iamjenthefriend": "https://static-cdn.jtvnw.net/jtv_user_pictures/64c79fe7-ff5b-4f6d-9b93-caaf6b4b2c20-profile_image-300x300.png",
   "iamsamyysweetheart": "https://static-cdn.jtvnw.net/jtv_user_pictures/ae3b2dbd-15cd-4ffa-9bad-35f588fcf6a3-profile_image-300x300.jpeg",
@@ -1119,7 +1120,7 @@
    "title": "God of War II"
   },
   {
-   "count": 54,
+   "count": 55,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1264,7 +1265,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797270900,
+ "generated_at": 1797271617,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -12728,6 +12729,13 @@
     44,
     1788198622,
     "2026-08-31"
+   ]
+  ],
+  "hofnpopper": [
+   [
+    112,
+    1797271218,
+    "2026-12-14"
    ]
   ],
   "holidayroadwarrior": [
@@ -34896,12 +34904,12 @@
   "art_box": 132,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 6587,
+  "entries": 6588,
   "first_ts": 1788197811,
   "games": 133,
-  "last_ts": 1797270856,
+  "last_ts": 1797271218,
   "platforms": 34,
-  "viewers": 343
+  "viewers": 344
  },
  "tagline": "Every game you were in the room for."
 }
