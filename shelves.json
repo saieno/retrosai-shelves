@@ -1121,7 +1121,9 @@
    "title": "God of War II"
   },
   {
-   "count": 59,
+   "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
+   "art_kind": "box",
+   "count": 60,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1266,7 +1268,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797273300,
+ "generated_at": 1797273500,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -25718,6 +25720,11 @@
   ],
   "seanwillplay": [
    [
+    112,
+    1797273392,
+    "2026-12-14"
+   ],
+   [
     113,
     1790020238,
     "2026-09-21"
@@ -34923,14 +34930,14 @@
  },
  "site": "RetroSai Shelves",
  "stats": {
-  "art": 132,
-  "art_box": 132,
+  "art": 133,
+  "art_box": 133,
   "art_cart": 0,
-  "art_none": 1,
-  "entries": 6592,
+  "art_none": 0,
+  "entries": 6593,
   "first_ts": 1788197811,
   "games": 133,
-  "last_ts": 1797273030,
+  "last_ts": 1797273392,
   "platforms": 34,
   "viewers": 345
  },
