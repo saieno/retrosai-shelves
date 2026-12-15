@@ -1128,7 +1128,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 85,
+   "count": 86,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1280,7 +1280,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797278817,
+ "generated_at": 1797353039,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -7277,6 +7277,11 @@
    ]
   ],
   "derpytater143": [
+   [
+    112,
+    1797278943,
+    "2026-12-14"
+   ],
    [
     36,
     1791562300,
@@ -35266,10 +35271,10 @@
   "art_box": 134,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6655,
+  "entries": 6656,
   "first_ts": 1788197811,
   "games": 134,
-  "last_ts": 1797278581,
+  "last_ts": 1797278943,
   "platforms": 34,
   "viewers": 350
  },
