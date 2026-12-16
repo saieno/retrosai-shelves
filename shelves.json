@@ -47,7 +47,9 @@
   "ceropio": "https://static-cdn.jtvnw.net/jtv_user_pictures/cc2d3bcd-73f9-4bc2-90a9-4b2e72081e97-profile_image-300x300.png",
   "charmion_": "https://static-cdn.jtvnw.net/jtv_user_pictures/380cfb76-f6e1-45f9-b060-70dac5f064ce-profile_image-300x300.png",
   "chef_eve": "https://static-cdn.jtvnw.net/jtv_user_pictures/fddd93a5-7e18-429c-9aef-98a9c57e3b60-profile_image-300x300.jpeg",
+  "chithebrat": "https://static-cdn.jtvnw.net/jtv_user_pictures/474cc3d0-364d-43c3-9eb7-ed1e269e3223-profile_image-300x300.png",
   "chizzsparkle": "https://static-cdn.jtvnw.net/jtv_user_pictures/91e634e5-93fe-407c-9029-00a995515529-profile_image-300x300.png",
+  "cirr4fun": "https://static-cdn.jtvnw.net/jtv_user_pictures/45f48d62-e73b-4ee3-9f24-6be0645ca232-profile_image-300x300.png",
   "clipless_grenade": "https://static-cdn.jtvnw.net/jtv_user_pictures/1fb63948-1a9b-471c-a0b8-2a6849c5a872-profile_image-300x300.png",
   "cmykolours": "https://static-cdn.jtvnw.net/jtv_user_pictures/98d24a26-a17c-4945-9cc5-07566f331e94-profile_image-300x300.jpeg",
   "codename230": "https://static-cdn.jtvnw.net/jtv_user_pictures/a87f24f2-4a5e-4784-8002-1bdc203eb2cf-profile_image-300x300.jpeg",
@@ -1131,7 +1133,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 105,
+   "count": 107,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1283,7 +1285,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797441300,
+ "generated_at": 1797441917,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -4722,6 +4724,13 @@
     "2026-08-31"
    ]
   ],
+  "chithebrat": [
+   [
+    112,
+    1797441886,
+    "2026-12-16"
+   ]
+  ],
   "chizzsparkle": [
    [
     64,
@@ -4744,6 +4753,13 @@
     64,
     1788236646,
     "2026-08-31"
+   ]
+  ],
+  "cirr4fun": [
+   [
+    112,
+    1797441644,
+    "2026-12-16"
    ]
   ],
   "clipless_grenade": [
@@ -35435,12 +35451,12 @@
   "art_box": 134,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6687,
+  "entries": 6689,
   "first_ts": 1788197811,
   "games": 134,
-  "last_ts": 1797441162,
+  "last_ts": 1797441886,
   "platforms": 34,
-  "viewers": 353
+  "viewers": 355
  },
  "tagline": "Every game you were in the room for."
 }
