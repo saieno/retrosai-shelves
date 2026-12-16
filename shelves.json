@@ -142,6 +142,7 @@
   "iwudacus": "https://static-cdn.jtvnw.net/jtv_user_pictures/5d3bff1e-4734-4f53-9747-71fed6c09bac-profile_image-300x300.png",
   "jacnotjac": "https://static-cdn.jtvnw.net/jtv_user_pictures/06328c16-517d-4e1a-8f0e-df06c28a7cf9-profile_image-300x300.png",
   "jadka82": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
+  "jay_forsakendragonsune": "https://static-cdn.jtvnw.net/jtv_user_pictures/694a9353-e10d-4b3d-bc5f-994bb69c312e-profile_image-300x300.jpeg",
   "jazzyxkitten": "https://static-cdn.jtvnw.net/jtv_user_pictures/040f103a-be58-475b-9693-4c72cc1027ab-profile_image-300x300.jpeg",
   "jdbrechtel": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc6838e4-31d7-438c-84f5-8e7d571a0ef2-profile_image-300x300.png",
   "jedi_megaman": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b12dbbb-b668-46fc-a4a4-512a2276b825-profile_image-300x300.png",
@@ -243,6 +244,7 @@
   "rigswreck": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed7c64a0-96b5-4a38-a2ef-975cae76d3a5-profile_image-300x300.png",
   "rob_onthebeat": "https://static-cdn.jtvnw.net/jtv_user_pictures/4992995e-7a73-4faa-8d1a-2a623502cfd3-profile_image-300x300.png",
   "rogueheytheresugah": "https://static-cdn.jtvnw.net/jtv_user_pictures/1631b99b-449f-4db3-ae42-1adec2c0d425-profile_image-300x300.png",
+  "roguewolfgaming101": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a837be4-af5c-49c3-9a24-41c59affebf1-profile_image-300x300.png",
   "rooster1llusion": "https://static-cdn.jtvnw.net/jtv_user_pictures/a56cf31c-4aa0-4d29-aad3-e58a2ea167db-profile_image-300x300.png",
   "rs25": "https://static-cdn.jtvnw.net/jtv_user_pictures/435968fd-8ea9-4792-bcba-014730c01adc-profile_image-300x300.png",
   "rubicn64": "https://static-cdn.jtvnw.net/jtv_user_pictures/7dc88fd3-bf11-4d89-ac02-58880982a3a5-profile_image-300x300.jpeg",
@@ -400,7 +402,7 @@
   {
    "art": "art/sega-dreamcast/crazy-taxi.webp",
    "art_kind": "box",
-   "count": 70,
+   "count": 82,
    "platform": "Sega Dreamcast",
    "title": "Crazy Taxi"
   },
@@ -1128,7 +1130,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 86,
+   "count": 100,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1280,7 +1282,7 @@
    "title": "Super Tempo"
   }
  ],
- "generated_at": 1797437100,
+ "generated_at": 1797439500,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -3359,6 +3361,11 @@
   ],
   "berserk_the_beheaded": [
    [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
+   [
     114,
     1797274664,
     "2026-12-14"
@@ -3380,6 +3387,11 @@
    ]
   ],
   "big_tx": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
    [
     106,
     1790178010,
@@ -3754,6 +3766,11 @@
    ]
   ],
   "blackramgxgaming": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
    [
     107,
     1790185145,
@@ -4140,6 +4157,11 @@
    ]
   ],
   "books_with_the_fur": [
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
    [
     112,
     1797274837,
@@ -4754,6 +4776,11 @@
   ],
   "codename230": [
    [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
     107,
     1790190319,
     "2026-09-23"
@@ -4817,6 +4844,11 @@
    ]
   ],
   "contagiousbrawler": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
    [
     36,
     1791559170,
@@ -5945,6 +5977,11 @@
    ]
   ],
   "crovera420": [
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
    [
     114,
     1797274664,
@@ -9362,6 +9399,11 @@
   ],
   "finneasfire": [
    [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
     8,
     1788795038,
     "2026-09-07"
@@ -10808,6 +10850,11 @@
    ]
   ],
   "ginger_tech_": [
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
    [
     114,
     1797274664,
@@ -13650,6 +13697,16 @@
   ],
   "iitz_mexi_brah": [
    [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
+   [
     37,
     1790020254,
     "2026-09-21"
@@ -14376,6 +14433,18 @@
     "2026-09-07"
    ]
   ],
+  "jay_forsakendragonsune": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ]
+  ],
   "jazzyxkitten": [
    [
     64,
@@ -14396,6 +14465,11 @@
    ]
   ],
   "jedi_megaman": [
+   [
+    112,
+    1797439471,
+    "2026-12-16"
+   ],
    [
     107,
     1790185145,
@@ -22243,6 +22317,16 @@
   ],
   "playanygoodbookslately": [
    [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
+   [
     96,
     1789178067,
     "2026-09-11"
@@ -24408,6 +24492,18 @@
     1,
     1788207180,
     "2026-08-31"
+   ]
+  ],
+  "roguewolfgaming101": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
    ]
   ],
   "rooster1llusion": [
@@ -27937,6 +28033,16 @@
    ]
   ],
   "spacexmike": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
    [
     36,
     1791559170,
@@ -32215,6 +32321,16 @@
   ],
   "therealmsnoname": [
    [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
+   [
     35,
     1789186153,
     "2026-09-11"
@@ -32658,6 +32774,11 @@
    ]
   ],
   "theroyjoy": [
+   [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
    [
     36,
     1791560598,
@@ -34546,6 +34667,16 @@
   ],
   "wernerml2": [
    [
+    112,
+    1797439183,
+    "2026-12-16"
+   ],
+   [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
+   [
     36,
     1791559272,
     "2026-10-09"
@@ -35087,6 +35218,11 @@
   ],
   "yoloswagginsyo": [
    [
+    8,
+    1797438946,
+    "2026-12-16"
+   ],
+   [
     112,
     1797275561,
     "2026-12-14"
@@ -35271,12 +35407,12 @@
   "art_box": 134,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6656,
+  "entries": 6682,
   "first_ts": 1788197811,
   "games": 134,
-  "last_ts": 1797278943,
+  "last_ts": 1797439471,
   "platforms": 34,
-  "viewers": 350
+  "viewers": 352
  },
  "tagline": "Every game you were in the room for."
 }
