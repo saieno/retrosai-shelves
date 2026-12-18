@@ -164,6 +164,7 @@
   "kelderoc": "https://static-cdn.jtvnw.net/jtv_user_pictures/593560fa-0ef3-4821-afd0-2ed308711a96-profile_image-300x300.png",
   "kerrplunk_": "https://static-cdn.jtvnw.net/jtv_user_pictures/e06bebeb-d8b2-447e-aa04-61e11a4f2fa9-profile_image-300x300.png",
   "kiakimayou": "https://static-cdn.jtvnw.net/jtv_user_pictures/c3d6825e-20ed-40c6-9676-fb7fa1d2af80-profile_image-300x300.jpeg",
+  "kittymcpancakes": "https://static-cdn.jtvnw.net/jtv_user_pictures/74caae0f-39d3-41ae-b87f-29e49e2919ca-profile_image-300x300.png",
   "krausergetsnaked4k": "https://static-cdn.jtvnw.net/jtv_user_pictures/8f816e18-610c-4cad-b007-df0b1c813a2e-profile_image-300x300.png",
   "kuwanger_x": "https://static-cdn.jtvnw.net/jtv_user_pictures/73c89851-3e2b-4c53-910c-7ec17b399832-profile_image-300x300.png",
   "kyriebug": "https://static-cdn.jtvnw.net/jtv_user_pictures/4ec02749-e882-497b-b1fa-6379b29b3acf-profile_image-300x300.png",
@@ -219,6 +220,7 @@
   "obi_juan_kenobi0": "https://static-cdn.jtvnw.net/jtv_user_pictures/cfc5cf1b-8fbe-4814-aca6-aa803e3ac9ee-profile_image-300x300.png",
   "ogyoungwaffle": "https://static-cdn.jtvnw.net/jtv_user_pictures/ee56ce32-c96f-4742-84d2-6b1091f4530f-profile_image-300x300.png",
   "onejayexe": "https://static-cdn.jtvnw.net/jtv_user_pictures/90fbc01d-f60f-4ca7-a288-711b054dd5b9-profile_image-300x300.png",
+  "onlineeric": "https://static-cdn.jtvnw.net/jtv_user_pictures/a5afae36-4151-468d-bbaf-51d0526ff094-profile_image-300x300.png",
   "opulentmyzery": "https://static-cdn.jtvnw.net/jtv_user_pictures/63e437fe-86e6-4a15-8ba0-80b4062ab910-profile_image-300x300.png",
   "otterspacebb": "https://static-cdn.jtvnw.net/jtv_user_pictures/bc4eb3ff-e12a-4cc7-bd67-c43a4e6f9934-profile_image-300x300.jpeg",
   "p1tchmen": "https://static-cdn.jtvnw.net/user-default-pictures-uv/41780b5a-def8-11e9-94d9-784f43822e80-profile_image-300x300.png",
@@ -284,6 +286,7 @@
   "spookygirl_boo": "https://static-cdn.jtvnw.net/jtv_user_pictures/df83fddb-14f3-4676-be93-94c69652fe3f-profile_image-300x300.png",
   "spoophy": "https://static-cdn.jtvnw.net/jtv_user_pictures/5a72c3e0-1702-4b80-a87a-8ae277588f36-profile_image-300x300.png",
   "squaresoftgoldenjrpgera": "https://static-cdn.jtvnw.net/jtv_user_pictures/64723ea4-966c-4a74-8cdb-380aa4676555-profile_image-300x300.png",
+  "ssolsolace": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebb84563-db81-4b9c-8940-64ed33ccfc7b-profile_image-300x300.png",
   "star_lord90tv": "https://static-cdn.jtvnw.net/jtv_user_pictures/ca92bcf7-baa4-4700-b606-a8375034cb7a-profile_image-300x300.png",
   "stellardeth": "https://static-cdn.jtvnw.net/jtv_user_pictures/17731470-03cc-4f1d-9c76-bb3f45bc1154-profile_image-300x300.png",
   "stinkyminkie": "https://static-cdn.jtvnw.net/jtv_user_pictures/799f83fa-71ad-42c1-910c-345f757a4b59-profile_image-300x300.png",
@@ -1146,7 +1149,7 @@
   {
    "art": "art/nec-pc-fx/angelique-special-2.webp",
    "art_kind": "box",
-   "count": 25,
+   "count": 31,
    "platform": "NEC PC-FX",
    "title": "Angelique Special 2"
   },
@@ -1296,9 +1299,16 @@
    "count": 28,
    "platform": "Sega Saturn Japan",
    "title": "Super Tempo"
+  },
+  {
+   "art": "art/nintendo-gamecube/luigi-s-mansion.webp",
+   "art_kind": "box",
+   "count": 30,
+   "platform": "Nintendo GameCube",
+   "title": "Luigi's Mansion"
   }
  ],
- "generated_at": 1797607500,
+ "generated_at": 1797608461,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -3416,6 +3426,11 @@
   ],
   "big_tx": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -4566,6 +4581,11 @@
   ],
   "casey__dilla": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -4906,6 +4926,11 @@
    ]
   ],
   "contagiousbrawler": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -5528,6 +5553,11 @@
    ]
   ],
   "courtney_a_ok": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -7387,6 +7417,11 @@
   ],
   "derpytater143": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -8116,6 +8151,11 @@
   ],
   "dook_silver": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -8511,6 +8551,11 @@
    ]
   ],
   "eldritchwawa": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -9554,6 +9599,11 @@
   ],
   "fruhara": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -10136,6 +10186,11 @@
   ],
   "ftakano": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -10656,6 +10711,11 @@
   ],
   "gavinharperlive": [
    [
+    135,
+    1797608363,
+    "2026-12-18"
+   ],
+   [
     115,
     1797274664,
     "2026-12-14"
@@ -11059,6 +11119,11 @@
    ]
   ],
   "glytchgames": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -13024,6 +13089,16 @@
   ],
   "hofnpopper": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
+    113,
+    1797607518,
+    "2026-12-18"
+   ],
+   [
     112,
     1797271218,
     "2026-12-14"
@@ -13049,6 +13124,11 @@
    ]
   ],
   "iamjenthefriend": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -14607,6 +14687,11 @@
   ],
   "jedi_megaman": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -15218,6 +15303,18 @@
     "2026-10-09"
    ]
   ],
+  "kittymcpancakes": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
+    113,
+    1797607880,
+    "2026-12-18"
+   ]
+  ],
   "krausergetsnaked4k": [
    [
     85,
@@ -15368,6 +15465,11 @@
    ]
   ],
   "kyriebug": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -18390,6 +18492,16 @@
   ],
   "medtech85": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
+    113,
+    1797607638,
+    "2026-12-18"
+   ],
+   [
     112,
     1797268771,
     "2026-12-14"
@@ -18472,6 +18584,11 @@
    ]
   ],
   "mistressmercy": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -19321,6 +19438,11 @@
   ],
   "moongoddess_13": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -19695,6 +19817,11 @@
    ]
   ],
   "munkeymell": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607397,
@@ -21311,6 +21438,18 @@
     1,
     1788207300,
     "2026-08-31"
+   ]
+  ],
+  "onlineeric": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
+    113,
+    1797607880,
+    "2026-12-18"
    ]
   ],
   "opulentmyzery": [
@@ -23121,6 +23260,11 @@
   ],
   "realninja522": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -24906,6 +25050,16 @@
    ]
   ],
   "rs25": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
+    113,
+    1797607880,
+    "2026-12-18"
+   ],
    [
     115,
     1797274664,
@@ -28226,6 +28380,11 @@
   ],
   "spacexmike": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -28534,7 +28693,19 @@
     "2026-08-31"
    ]
   ],
+  "ssolsolace": [
+   [
+    113,
+    1797607518,
+    "2026-12-18"
+   ]
+  ],
   "star_lord90tv": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -29219,6 +29390,11 @@
    ]
   ],
   "stellardeth": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -30772,6 +30948,11 @@
    ]
   ],
   "that_one_persona": [
+   [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
    [
     113,
     1797607343,
@@ -32710,6 +32891,11 @@
   ],
   "therenegadejester": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -32991,6 +33177,11 @@
    ]
   ],
   "theroyjoy": [
+   [
+    135,
+    1797608121,
+    "2026-12-18"
+   ],
    [
     112,
     1797439183,
@@ -34746,6 +34937,11 @@
   ],
   "videogameweekend": [
    [
+    135,
+    1797607997,
+    "2026-12-18"
+   ],
+   [
     113,
     1797607343,
     "2026-12-18"
@@ -35627,16 +35823,16 @@
  },
  "site": "RetroSai Shelves",
  "stats": {
-  "art": 135,
-  "art_box": 135,
+  "art": 136,
+  "art_box": 136,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6720,
+  "entries": 6756,
   "first_ts": 1788197811,
-  "games": 135,
-  "last_ts": 1797607397,
+  "games": 136,
+  "last_ts": 1797608363,
   "platforms": 35,
-  "viewers": 361
+  "viewers": 364
  },
  "tagline": "Every game you were in the room for."
 }
