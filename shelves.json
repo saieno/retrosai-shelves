@@ -1142,7 +1142,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 121,
+   "count": 123,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1308,7 +1308,7 @@
    "title": "Luigi's Mansion"
   }
  ],
- "generated_at": 1797609300,
+ "generated_at": 1797610261,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -16140,6 +16140,11 @@
   ],
   "larrykernel": [
    [
+    112,
+    1797609570,
+    "2026-12-18"
+   ],
+   [
     36,
     1791559170,
     "2026-10-09"
@@ -18417,6 +18422,11 @@
    ]
   ],
   "mathgss1": [
+   [
+    112,
+    1797609449,
+    "2026-12-18"
+   ],
    [
     53,
     1788209591,
@@ -35882,10 +35892,10 @@
   "art_box": 136,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6767,
+  "entries": 6769,
   "first_ts": 1788197811,
   "games": 136,
-  "last_ts": 1797609087,
+  "last_ts": 1797609570,
   "platforms": 35,
   "viewers": 364
  },
