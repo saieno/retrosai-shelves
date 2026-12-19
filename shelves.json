@@ -1185,7 +1185,7 @@
   {
    "art": "art/sony-playstation-4/grand-theft-auto-v.webp",
    "art_kind": "box",
-   "count": 33,
+   "count": 36,
    "platform": "Sony PlayStation 4",
    "title": "Grand Theft Auto V"
   },
@@ -1372,7 +1372,7 @@
    "title": "Luigi's Mansion"
   }
  ],
- "generated_at": 1797704671,
+ "generated_at": 1797705300,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -18638,6 +18638,11 @@
   ],
   "malebox_": [
    [
+    118,
+    1797705190,
+    "2026-12-19"
+   ],
+   [
     111,
     1797700973,
     "2026-12-19"
@@ -27414,6 +27419,11 @@
   ],
   "scytheblade234": [
    [
+    118,
+    1797705190,
+    "2026-12-19"
+   ],
+   [
     124,
     1797274664,
     "2026-12-14"
@@ -28742,6 +28752,11 @@
    ]
   ],
   "shroomnotic": [
+   [
+    118,
+    1797704949,
+    "2026-12-19"
+   ],
    [
     124,
     1797274664,
@@ -37408,10 +37423,10 @@
   "art_box": 145,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 7059,
+  "entries": 7062,
   "first_ts": 1788197811,
   "games": 145,
-  "last_ts": 1797704587,
+  "last_ts": 1797705190,
   "platforms": 35,
   "viewers": 365
  },
