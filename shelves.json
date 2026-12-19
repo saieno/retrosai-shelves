@@ -1135,7 +1135,7 @@
   {
    "art": "art/sony-playstation-2/grand-theft-auto-vice-city.webp",
    "art_kind": "box",
-   "count": 25,
+   "count": 29,
    "platform": "Sony PlayStation 2",
    "title": "Grand Theft Auto: Vice City"
   },
@@ -1322,7 +1322,7 @@
    "title": "Luigi's Mansion"
   }
  ],
- "generated_at": 1797701071,
+ "generated_at": 1797701700,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -9606,6 +9606,11 @@
   ],
   "eternalarcade": [
    [
+    111,
+    1797701207,
+    "2026-12-19"
+   ],
+   [
     10,
     1788219850,
     "2026-08-31"
@@ -14782,6 +14787,11 @@
    ]
   ],
   "itsclairbear": [
+   [
+    111,
+    1797701449,
+    "2026-12-19"
+   ],
    [
     110,
     1797700263,
@@ -29059,6 +29069,11 @@
   ],
   "ssolsolace": [
    [
+    111,
+    1797701087,
+    "2026-12-19"
+   ],
+   [
     115,
     1797607518,
     "2026-12-18"
@@ -34576,6 +34591,11 @@
   ],
   "toasty_mcboost": [
    [
+    111,
+    1797701087,
+    "2026-12-19"
+   ],
+   [
     117,
     1797274664,
     "2026-12-14"
@@ -36266,10 +36286,10 @@
   "art_box": 138,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 6841,
+  "entries": 6845,
   "first_ts": 1788197811,
   "games": 138,
-  "last_ts": 1797700973,
+  "last_ts": 1797701449,
   "platforms": 35,
   "viewers": 364
  },
