@@ -1129,28 +1129,28 @@
   {
    "art": "art/sega-dreamcast/grand-theft-auto-2.webp",
    "art_kind": "box",
-   "count": 23,
+   "count": 24,
    "platform": "Sega Dreamcast",
    "title": "Grand Theft Auto 2"
   },
   {
    "art": "art/sony-playstation-2/grand-theft-auto-vice-city.webp",
    "art_kind": "box",
-   "count": 29,
+   "count": 30,
    "platform": "Sony PlayStation 2",
    "title": "Grand Theft Auto: Vice City"
   },
   {
    "art": "art/sony-psp/grand-theft-auto-liberty-city-stories.webp",
    "art_kind": "box",
-   "count": 27,
+   "count": 28,
    "platform": "Sony PlayStation Portable",
    "title": "Grand Theft Auto: Liberty City Stories"
   },
   {
    "art": "art/sega-dreamcast/grand-theft-auto-iii.webp",
    "art_kind": "box",
-   "count": 29,
+   "count": 30,
    "platform": "Sega Dreamcast",
    "title": "Grand Theft Auto III"
   },
@@ -1372,7 +1372,7 @@
    "title": "Luigi's Mansion"
   }
  ],
- "generated_at": 1797705300,
+ "generated_at": 1797861569,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -8903,6 +8903,26 @@
    [
     114,
     1797702897,
+    "2026-12-19"
+   ],
+   [
+    113,
+    1797702249,
+    "2026-12-19"
+   ],
+   [
+    112,
+    1797701887,
+    "2026-12-19"
+   ],
+   [
+    111,
+    1797700973,
+    "2026-12-19"
+   ],
+   [
+    110,
+    1797700263,
     "2026-12-19"
    ],
    [
@@ -37423,7 +37443,7 @@
   "art_box": 145,
   "art_cart": 0,
   "art_none": 0,
-  "entries": 7062,
+  "entries": 7066,
   "first_ts": 1788197811,
   "games": 145,
   "last_ts": 1797705190,
