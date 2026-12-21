@@ -281,6 +281,7 @@
   "silvervaneem": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec4e9269-83a4-4a10-af26-153c8366fe24-profile_image-300x300.png",
   "sl0nk0b0mb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f0647011-3f1c-4b54-af26-284db6ed9543-profile_image-300x300.png",
   "smilingbig": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
+  "softservedsnow": "https://static-cdn.jtvnw.net/jtv_user_pictures/522ba7b6-8cb7-4643-9607-5e81279d15ed-profile_image-300x300.jpeg",
   "soleindecision": "https://static-cdn.jtvnw.net/jtv_user_pictures/soleindecision-profile_image-1b9e7cdcbbfe18bb-300x300.jpeg",
   "spacexmike": "https://static-cdn.jtvnw.net/jtv_user_pictures/2e235e5c-9bbc-46c9-8644-b8382fed1505-profile_image-300x300.png",
   "spencermcelrea": "https://static-cdn.jtvnw.net/jtv_user_pictures/b913e07f-c434-4384-83c0-fc8230fce77e-profile_image-300x300.png",
@@ -1372,12 +1373,12 @@
    "title": "Luigi's Mansion"
   },
   {
-   "count": 24,
+   "count": 33,
    "platform": "Steam",
    "title": "Trackmania (2020)"
   }
  ],
- "generated_at": 1797870300,
+ "generated_at": 1797870900,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -18310,6 +18311,11 @@
   ],
   "lunavexi": [
    [
+    145,
+    1797870771,
+    "2026-12-21"
+   ],
+   [
     135,
     1790014877,
     "2026-09-21"
@@ -20526,6 +20532,11 @@
   ],
   "motu_247365": [
    [
+    145,
+    1797870409,
+    "2026-12-21"
+   ],
+   [
     109,
     1797267265,
     "2026-12-14"
@@ -21944,6 +21955,11 @@
    ]
   ],
   "norskbriar": [
+   [
+    145,
+    1797870530,
+    "2026-12-21"
+   ],
    [
     111,
     1797700973,
@@ -23398,6 +23414,11 @@
    ]
   ],
   "panda_pause": [
+   [
+    145,
+    1797870650,
+    "2026-12-21"
+   ],
    [
     118,
     1797704517,
@@ -27922,6 +27943,11 @@
   ],
   "shadikennn": [
    [
+    145,
+    1797870892,
+    "2026-12-21"
+   ],
+   [
     118,
     1797704517,
     "2026-12-19"
@@ -28743,6 +28769,11 @@
    ]
   ],
   "shinyyesi": [
+   [
+    145,
+    1797870409,
+    "2026-12-21"
+   ],
    [
     124,
     1797274664,
@@ -29685,6 +29716,13 @@
     85,
     1789147343,
     "2026-09-11"
+   ]
+  ],
+  "softservedsnow": [
+   [
+    145,
+    1797870892,
+    "2026-12-21"
    ]
   ],
   "soleindecision": [
@@ -35773,6 +35811,11 @@
   ],
   "toasty_mcboost": [
    [
+    145,
+    1797870409,
+    "2026-12-21"
+   ],
+   [
     118,
     1797704517,
     "2026-12-19"
@@ -37379,6 +37422,11 @@
   ],
   "yoloswagginsyo": [
    [
+    145,
+    1797870409,
+    "2026-12-21"
+   ],
+   [
     8,
     1797438946,
     "2026-12-16"
@@ -37568,12 +37616,12 @@
   "art_box": 145,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 7090,
+  "entries": 7099,
   "first_ts": 1788197811,
   "games": 146,
-  "last_ts": 1797870288,
+  "last_ts": 1797870892,
   "platforms": 35,
-  "viewers": 365
+  "viewers": 366
  },
  "tagline": "Every game you were in the room for."
 }
