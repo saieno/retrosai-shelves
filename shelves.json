@@ -1408,12 +1408,14 @@
    "title": "Luigi's Mansion"
   },
   {
+   "art": "art/steam/trackmania-2020.webp",
+   "art_kind": "box",
    "count": 42,
    "platform": "Steam",
    "title": "Trackmania (2020)"
   }
  ],
- "generated_at": 1797893469,
+ "generated_at": 1797893879,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -38552,10 +38554,10 @@
  },
  "site": "RetroSai Shelves",
  "stats": {
-  "art": 150,
-  "art_box": 150,
+  "art": 151,
+  "art_box": 151,
   "art_cart": 0,
-  "art_none": 1,
+  "art_none": 0,
   "entries": 7280,
   "first_ts": 1788197811,
   "games": 151,
