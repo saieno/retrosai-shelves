@@ -1255,7 +1255,7 @@
   {
    "art": "art/nintendo-switch/pokemon-pokopia.webp",
    "art_kind": "box",
-   "count": 31,
+   "count": 33,
    "platform": "Nintendo Switch",
    "title": "Pokémon Pokopia"
   },
@@ -1412,7 +1412,7 @@
    "title": "Trackmania (2020)"
   }
  ],
- "generated_at": 1797876301,
+ "generated_at": 1797877113,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -3602,6 +3602,11 @@
    ]
   ],
   "berserk_the_beheaded": [
+   [
+    128,
+    1797876814,
+    "2026-12-21"
+   ],
    [
     8,
     1797438946,
@@ -19214,6 +19219,11 @@
    ]
   ],
   "malebox_": [
+   [
+    128,
+    1797876814,
+    "2026-12-21"
+   ],
    [
     122,
     1797705190,
@@ -38547,10 +38557,10 @@
   "art_box": 149,
   "art_cart": 0,
   "art_none": 2,
-  "entries": 7278,
+  "entries": 7280,
   "first_ts": 1788197811,
   "games": 151,
-  "last_ts": 1797876126,
+  "last_ts": 1797876814,
   "platforms": 36,
   "viewers": 367
  },
