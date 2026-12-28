@@ -441,7 +441,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 139,
+   "count": 140,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1459,7 +1459,7 @@
    "title": "Trackmania (2020)"
   }
  ],
- "generated_at": 1798488300,
+ "generated_at": 1798489187,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -26998,6 +26998,11 @@
   ],
   "richardfuzz": [
    [
+    11,
+    1798488549,
+    "2026-12-28"
+   ],
+   [
     113,
     1797877542,
     "2026-12-21"
@@ -39744,10 +39749,10 @@
   "art_box": 156,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 7506,
+  "entries": 7507,
   "first_ts": 1788197811,
   "games": 157,
-  "last_ts": 1798488186,
+  "last_ts": 1798488549,
   "platforms": 38,
   "viewers": 372
  },
