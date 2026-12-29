@@ -364,6 +364,7 @@
   "x33843": "https://static-cdn.jtvnw.net/jtv_user_pictures/3e11fe45-7f0d-4fb2-962d-a5644a0995d9-profile_image-300x300.png",
   "xaertes": "https://static-cdn.jtvnw.net/jtv_user_pictures/27b7ba94-4e48-4de1-b73a-cac1232f880c-profile_image-300x300.png",
   "xekard": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6eeec18-ed20-4d93-835b-6abb84dd47c3-profile_image-300x300.png",
+  "xxxwyliexxx": "https://static-cdn.jtvnw.net/jtv_user_pictures/b49ba757-42cf-4bb7-8042-91a486ae2ecc-profile_image-300x300.png",
   "yaix_03": "https://static-cdn.jtvnw.net/jtv_user_pictures/2df67044-6b5e-412c-8438-22efc6be66f0-profile_image-300x300.jpeg",
   "yanakama07": "https://static-cdn.jtvnw.net/jtv_user_pictures/0b0b4d80-11e1-4742-b78b-fe2e57649463-profile_image-300x300.png",
   "yoloswagginsyo": "https://static-cdn.jtvnw.net/jtv_user_pictures/7dc10aff-7b90-4c86-8cfc-f0521e23beea-profile_image-300x300.png",
@@ -470,7 +471,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 69,
+   "count": 72,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1551,7 +1552,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798577485,
+ "generated_at": 1798578301,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -8944,6 +8945,11 @@
    ]
   ],
   "doc_jerriko": [
+   [
+    13,
+    1798578168,
+    "2026-12-29"
+   ],
    [
     12,
     1798489961,
@@ -28881,6 +28887,11 @@
   ],
   "rigswreck": [
    [
+    13,
+    1798578047,
+    "2026-12-29"
+   ],
+   [
     12,
     1798489961,
     "2026-12-28"
@@ -42014,6 +42025,13 @@
     "2026-08-31"
    ]
   ],
+  "xxxwyliexxx": [
+   [
+    13,
+    1798577926,
+    "2026-12-29"
+   ]
+  ],
   "yaix_03": [
    [
     158,
@@ -42406,12 +42424,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8014,
+  "entries": 8017,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798576958,
+  "last_ts": 1798578168,
   "platforms": 39,
-  "viewers": 387
+  "viewers": 388
  },
  "tagline": "Every game you were in the room for."
 }
