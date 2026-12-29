@@ -228,6 +228,7 @@
   "nate_dogg_80": "https://static-cdn.jtvnw.net/user-default-pictures-uv/215b7342-def9-11e9-9a66-784f43822e80-profile_image-300x300.png",
   "negatron00": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed0ab23f-d347-4b1e-b886-70ea1e281b8f-profile_image-300x300.jpeg",
   "neiloch": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b56392b-4868-4054-8861-6334f189c8c6-profile_image-300x300.png",
+  "nermomma": "https://static-cdn.jtvnw.net/jtv_user_pictures/95f88fd2-7d44-46c8-b7f1-d96db71d6d3a-profile_image-300x300.png",
   "nmsplays": "https://static-cdn.jtvnw.net/jtv_user_pictures/9195208e-5036-4796-b745-2be15a6e144f-profile_image-300x300.png",
   "norskbriar": "https://static-cdn.jtvnw.net/jtv_user_pictures/7da91e1b-ba78-4ed1-8419-acd31095aa79-profile_image-300x300.jpeg",
   "notsumei": "https://static-cdn.jtvnw.net/jtv_user_pictures/4f7c058a-2c16-41d7-9a42-5daaca426fbf-profile_image-300x300.png",
@@ -465,7 +466,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 154,
+   "count": 156,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1560,7 +1561,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798587300,
+ "generated_at": 1798588285,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -4505,6 +4506,11 @@
    ]
   ],
   "bitknightstudios": [
+   [
+    11,
+    1798587963,
+    "2026-12-29"
+   ],
    [
     70,
     1788234975,
@@ -24927,6 +24933,13 @@
     "2026-08-31"
    ]
   ],
+  "nermomma": [
+   [
+    11,
+    1798588084,
+    "2026-12-29"
+   ]
+  ],
   "nmsplays": [
    [
     60,
@@ -42758,12 +42771,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8079,
+  "entries": 8081,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798587238,
+  "last_ts": 1798588084,
   "platforms": 39,
-  "viewers": 396
+  "viewers": 397
  },
  "tagline": "Every game you were in the room for."
 }
