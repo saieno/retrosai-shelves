@@ -142,6 +142,7 @@
   "ikg2214": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png",
   "ilija_supertzar": "https://static-cdn.jtvnw.net/jtv_user_pictures/19c67270-bc0c-4e3e-9873-75983ce94c80-profile_image-300x300.png",
   "illfinity": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7f7fa17-8b41-4844-945a-19a571621d44-profile_image-300x300.png",
+  "illusivshadow": "https://static-cdn.jtvnw.net/jtv_user_pictures/317747a9-9f80-4b7e-911f-9fce2d47d5af-profile_image-300x300.png",
   "imbeccableimages": "https://static-cdn.jtvnw.net/jtv_user_pictures/7ebf544a-9674-4b9a-8ef3-014d4f9c5aa3-profile_image-300x300.png",
   "insanity_kit": "https://static-cdn.jtvnw.net/jtv_user_pictures/4a1c9a67-03ad-4435-8274-63c5c0713db4-profile_image-300x300.png",
   "ir0nmandan": "https://static-cdn.jtvnw.net/jtv_user_pictures/e12a0457-3e08-4b55-b37d-1cdae6bebdbb-profile_image-300x300.png",
@@ -1194,7 +1195,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 49,
+   "count": 56,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1547,7 +1548,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798572900,
+ "generated_at": 1798573885,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -5729,6 +5730,11 @@
   ],
   "charmion_": [
    [
+    117,
+    1798573573,
+    "2026-12-29"
+   ],
+   [
     165,
     1797871617,
     "2026-12-21"
@@ -7251,6 +7257,11 @@
    ]
   ],
   "crocodylusgames": [
+   [
+    117,
+    1798573331,
+    "2026-12-29"
+   ],
    [
     12,
     1798489961,
@@ -15343,6 +15354,11 @@
   ],
   "heroxherotv": [
    [
+    117,
+    1798572969,
+    "2026-12-29"
+   ],
+   [
     11,
     1797443455,
     "2026-12-16"
@@ -17200,6 +17216,13 @@
     "2026-08-31"
    ]
   ],
+  "illusivshadow": [
+   [
+    117,
+    1798573694,
+    "2026-12-29"
+   ]
+  ],
   "imbeccableimages": [
    [
     141,
@@ -18391,6 +18414,11 @@
    ]
   ],
   "kittymcpancakes": [
+   [
+    117,
+    1798573573,
+    "2026-12-29"
+   ],
    [
     11,
     1797608547,
@@ -21604,6 +21632,11 @@
    ]
   ],
   "mastermax165": [
+   [
+    117,
+    1798573815,
+    "2026-12-29"
+   ],
    [
     12,
     1798489961,
@@ -26948,6 +26981,11 @@
    ]
   ],
   "pmo659": [
+   [
+    117,
+    1798573573,
+    "2026-12-29"
+   ],
    [
     165,
     1797871254,
@@ -42294,12 +42332,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 7994,
+  "entries": 8001,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798572727,
+  "last_ts": 1798573815,
   "platforms": 39,
-  "viewers": 383
+  "viewers": 384
  },
  "tagline": "Every game you were in the room for."
 }
