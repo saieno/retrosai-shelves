@@ -1196,7 +1196,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 58,
+   "count": 62,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1549,7 +1549,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798574700,
+ "generated_at": 1798575685,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -9154,6 +9154,11 @@
    ]
   ],
   "dojimbo": [
+   [
+    117,
+    1798574783,
+    "2026-12-29"
+   ],
    [
     129,
     1797704517,
@@ -27618,6 +27623,11 @@
   ],
   "reaperredacted": [
    [
+    117,
+    1798575267,
+    "2026-12-29"
+   ],
+   [
     90,
     1790018816,
     "2026-09-21"
@@ -33872,6 +33882,11 @@
    ]
   ],
   "squaresoftgoldenjrpgera": [
+   [
+    117,
+    1798575146,
+    "2026-12-29"
+   ],
    [
     126,
     1797703416,
@@ -40818,6 +40833,11 @@
   ],
   "vaatirabbit": [
    [
+    117,
+    1798575146,
+    "2026-12-29"
+   ],
+   [
     142,
     1797876126,
     "2026-12-21"
@@ -42345,10 +42365,10 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8003,
+  "entries": 8007,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798574662,
+  "last_ts": 1798575267,
   "platforms": 39,
   "viewers": 385
  },
