@@ -123,6 +123,7 @@
   "haggardhessian": "https://static-cdn.jtvnw.net/jtv_user_pictures/6c39187e-275e-452f-80bd-427af64d6054-profile_image-300x300.png",
   "handalfthebae": "https://static-cdn.jtvnw.net/jtv_user_pictures/9955087f-932c-4c0c-bce2-559fca320170-profile_image-300x300.png",
   "hank_hill_x": "https://static-cdn.jtvnw.net/jtv_user_pictures/9583f7fd-6517-4c34-8511-9f7d7cd51c58-profile_image-300x300.png",
+  "happystevesix": "https://static-cdn.jtvnw.net/jtv_user_pictures/54565a2c-350f-469e-aa1d-7192b4ef3fd9-profile_image-300x300.png",
   "harmphrey": "https://static-cdn.jtvnw.net/jtv_user_pictures/452fcb56-6a02-43b0-a69f-cd4d473e378b-profile_image-300x300.png",
   "harold_the_hatter": "https://static-cdn.jtvnw.net/jtv_user_pictures/b2f0bf5a-e6e5-4950-96ef-006fca0c704a-profile_image-300x300.png",
   "henryhjr": "https://static-cdn.jtvnw.net/jtv_user_pictures/089f12d2-92df-45c6-9363-c7429b500133-profile_image-300x300.jpeg",
@@ -1430,7 +1431,7 @@
   {
    "art": "art/sony-playstation-2/hack-infection.webp",
    "art_kind": "box",
-   "count": 30,
+   "count": 34,
    "platform": "Sony PlayStation 2",
    "title": ".hack//Infection"
   },
@@ -1484,7 +1485,7 @@
    "title": "Trackmania (2020)"
   }
  ],
- "generated_at": 1798563085,
+ "generated_at": 1798563900,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -6332,6 +6333,11 @@
   ],
   "courtney_a_ok": [
    [
+    152,
+    1798563793,
+    "2026-12-29"
+   ],
+   [
     12,
     1798490121,
     "2026-12-28"
@@ -9182,6 +9188,11 @@
    ]
   ],
   "dook_silver": [
+   [
+    152,
+    1798563190,
+    "2026-12-29"
+   ],
    [
     115,
     1797877335,
@@ -13916,6 +13927,11 @@
   ],
   "gypsy_darling": [
    [
+    152,
+    1798563310,
+    "2026-12-29"
+   ],
+   [
     10,
     1798487045,
     "2026-12-28"
@@ -14577,6 +14593,13 @@
     50,
     1788198984,
     "2026-08-31"
+   ]
+  ],
+  "happystevesix": [
+   [
+    152,
+    1798563673,
+    "2026-12-29"
    ]
   ],
   "harmphrey": [
@@ -40397,12 +40420,12 @@
   "art_box": 159,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 7630,
+  "entries": 7634,
   "first_ts": 1788197811,
   "games": 160,
-  "last_ts": 1798562828,
+  "last_ts": 1798563793,
   "platforms": 38,
-  "viewers": 376
+  "viewers": 377
  },
  "tagline": "Every game you were in the room for."
 }
