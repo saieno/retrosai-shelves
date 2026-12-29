@@ -322,6 +322,7 @@
   "the_80sdude": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
   "the_jackal3416": "https://static-cdn.jtvnw.net/jtv_user_pictures/327ff3af-aa89-49e5-b4a0-b28c1e2fd2fe-profile_image-300x300.png",
   "thecheshirecat01": "https://static-cdn.jtvnw.net/jtv_user_pictures/f3a263ad-935b-4ce9-8bb0-bceb2b678f99-profile_image-300x300.png",
+  "thecomfycoqui": "https://static-cdn.jtvnw.net/jtv_user_pictures/26508451-43ac-49a0-9ff7-77f0d9e27bd3-profile_image-300x300.png",
   "thedogmatix": "https://static-cdn.jtvnw.net/jtv_user_pictures/a12ba3d3-d14c-4033-8076-aa0f52de9590-profile_image-300x300.jpeg",
   "theexterminater": "https://static-cdn.jtvnw.net/jtv_user_pictures/79c3aacf-222d-43f4-8702-45184939cceb-profile_image-300x300.png",
   "thegamercollective": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4ef1589-d5e9-4ff5-b0b6-b9066cd42d52-profile_image-300x300.png",
@@ -471,7 +472,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 72,
+   "count": 78,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1552,7 +1553,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798578301,
+ "generated_at": 1798579285,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -18435,6 +18436,11 @@
   ],
   "kelderoc": [
    [
+    13,
+    1798579259,
+    "2026-12-29"
+   ],
+   [
     11,
     1797268920,
     "2026-12-14"
@@ -20409,6 +20415,11 @@
   ],
   "littlecynic": [
    [
+    13,
+    1798579138,
+    "2026-12-29"
+   ],
+   [
     43,
     1789170516,
     "2026-09-11"
@@ -22102,6 +22113,11 @@
    ]
   ],
   "mistressmercy": [
+   [
+    13,
+    1798579017,
+    "2026-12-29"
+   ],
    [
     118,
     1798567515,
@@ -33610,6 +33626,11 @@
   ],
   "spacexmike": [
    [
+    13,
+    1798579138,
+    "2026-12-29"
+   ],
+   [
     140,
     1798565845,
     "2026-12-29"
@@ -37425,6 +37446,13 @@
     131,
     1790018278,
     "2026-09-21"
+   ]
+  ],
+  "thecomfycoqui": [
+   [
+    13,
+    1798579259,
+    "2026-12-29"
    ]
   ],
   "thedogmatix": [
@@ -42034,6 +42062,11 @@
   ],
   "yaix_03": [
    [
+    13,
+    1798579259,
+    "2026-12-29"
+   ],
+   [
     158,
     1798562384,
     "2026-12-29"
@@ -42424,12 +42457,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8017,
+  "entries": 8023,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798578168,
+  "last_ts": 1798579259,
   "platforms": 39,
-  "viewers": 388
+  "viewers": 389
  },
  "tagline": "Every game you were in the room for."
 }
