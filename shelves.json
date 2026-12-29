@@ -44,6 +44,7 @@
   "bulbasaur_savie": "https://static-cdn.jtvnw.net/jtv_user_pictures/19427970-3465-41d2-8494-47f8ec004066-profile_image-300x300.png",
   "busybeebry": "https://static-cdn.jtvnw.net/jtv_user_pictures/283771f4-ee11-4212-bc5c-616d206d184b-profile_image-300x300.png",
   "caiyanoregiggles": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6a37007-0f50-4e20-8313-e65521a174ae-profile_image-300x300.png",
+  "cajungeek": "https://static-cdn.jtvnw.net/jtv_user_pictures/5134d95a-580e-49e3-b23f-28fa1b14f643-profile_image-300x300.png",
   "calcitra": "https://static-cdn.jtvnw.net/jtv_user_pictures/7ef63750-1860-4eb0-ab45-07fc31958389-profile_image-300x300.jpeg",
   "canteu": "https://static-cdn.jtvnw.net/jtv_user_pictures/65eb6036-3cdc-4597-8c3c-4a53e0b8a0f6-profile_image-300x300.png",
   "cascaly1": "https://static-cdn.jtvnw.net/jtv_user_pictures/4d949146-1639-4fd7-9c54-2fe6ccfac889-profile_image-300x300.png",
@@ -146,6 +147,7 @@
   "illfinity": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7f7fa17-8b41-4844-945a-19a571621d44-profile_image-300x300.png",
   "illusivshadow": "https://static-cdn.jtvnw.net/jtv_user_pictures/317747a9-9f80-4b7e-911f-9fce2d47d5af-profile_image-300x300.png",
   "imbeccableimages": "https://static-cdn.jtvnw.net/jtv_user_pictures/7ebf544a-9674-4b9a-8ef3-014d4f9c5aa3-profile_image-300x300.png",
+  "infein": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png",
   "insanity_kit": "https://static-cdn.jtvnw.net/jtv_user_pictures/4a1c9a67-03ad-4435-8274-63c5c0713db4-profile_image-300x300.png",
   "ir0nmandan": "https://static-cdn.jtvnw.net/jtv_user_pictures/e12a0457-3e08-4b55-b37d-1cdae6bebdbb-profile_image-300x300.png",
   "its_colby_": "https://static-cdn.jtvnw.net/jtv_user_pictures/775865b6-5de6-4660-9641-74b222ffdf06-profile_image-300x300.jpeg",
@@ -156,6 +158,7 @@
   "iwudacus": "https://static-cdn.jtvnw.net/jtv_user_pictures/5d3bff1e-4734-4f53-9747-71fed6c09bac-profile_image-300x300.png",
   "jacnotjac": "https://static-cdn.jtvnw.net/jtv_user_pictures/06328c16-517d-4e1a-8f0e-df06c28a7cf9-profile_image-300x300.png",
   "jadka82": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
+  "jasonnug": "https://static-cdn.jtvnw.net/jtv_user_pictures/474001e6-1610-486c-8043-d02868c800a5-profile_image-300x300.png",
   "jay_forsakendragonsune": "https://static-cdn.jtvnw.net/jtv_user_pictures/7299337d-cedc-4075-91e1-360288052f07-profile_image-300x300.jpeg",
   "jazzyxkitten": "https://static-cdn.jtvnw.net/jtv_user_pictures/040f103a-be58-475b-9693-4c72cc1027ab-profile_image-300x300.jpeg",
   "jdbrechtel": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc6838e4-31d7-438c-84f5-8e7d571a0ef2-profile_image-300x300.png",
@@ -474,7 +477,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 87,
+   "count": 91,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1555,7 +1558,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798582885,
+ "generated_at": 1798583700,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -5468,6 +5471,13 @@
     "2026-08-31"
    ]
   ],
+  "cajungeek": [
+   [
+    13,
+    1798583128,
+    "2026-12-29"
+   ]
+  ],
   "calcitra": [
    [
     40,
@@ -5872,6 +5882,11 @@
    ]
   ],
   "cmykolours": [
+   [
+    13,
+    1798583128,
+    "2026-12-29"
+   ],
    [
     38,
     1788229034,
@@ -17346,6 +17361,13 @@
     "2026-09-02"
    ]
   ],
+  "infein": [
+   [
+    13,
+    1798582886,
+    "2026-12-29"
+   ]
+  ],
   "insanity_kit": [
    [
     13,
@@ -17684,6 +17706,13 @@
     91,
     1788803477,
     "2026-09-07"
+   ]
+  ],
+  "jasonnug": [
+   [
+    13,
+    1798583612,
+    "2026-12-29"
    ]
   ],
   "jay_forsakendragonsune": [
@@ -42508,12 +42537,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8032,
+  "entries": 8036,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798582524,
+  "last_ts": 1798583612,
   "platforms": 39,
-  "viewers": 391
+  "viewers": 394
  },
  "tagline": "Every game you were in the room for."
 }
