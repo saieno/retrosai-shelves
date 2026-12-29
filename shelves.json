@@ -1511,12 +1511,12 @@
   {
    "art": "art/super-nintendo-entertainment-system/whirlo.webp",
    "art_kind": "box",
-   "count": 41,
+   "count": 44,
    "platform": "Super Nintendo Entertainment System",
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798566685,
+ "generated_at": 1798567500,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -17260,6 +17260,11 @@
   ],
   "jedi_megaman": [
    [
+    163,
+    1798567173,
+    "2026-12-29"
+   ],
+   [
     161,
     1797870075,
     "2026-12-21"
@@ -22108,6 +22113,11 @@
    ]
   ],
   "mistyrosey": [
+   [
+    163,
+    1798567053,
+    "2026-12-29"
+   ],
    [
     12,
     1798489961,
@@ -31393,6 +31403,11 @@
    ]
   ],
   "shaun_da_bomb": [
+   [
+    163,
+    1798567415,
+    "2026-12-29"
+   ],
    [
     161,
     1797870288,
@@ -41302,10 +41317,10 @@
   "art_box": 163,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 7803,
+  "entries": 7806,
   "first_ts": 1788197811,
   "games": 164,
-  "last_ts": 1798566637,
+  "last_ts": 1798567415,
   "platforms": 38,
   "viewers": 380
  },
