@@ -177,6 +177,7 @@
   "kuwanger_x": "https://static-cdn.jtvnw.net/jtv_user_pictures/73c89851-3e2b-4c53-910c-7ec17b399832-profile_image-300x300.png",
   "kyriebug": "https://static-cdn.jtvnw.net/jtv_user_pictures/4ec02749-e882-497b-b1fa-6379b29b3acf-profile_image-300x300.png",
   "l0u7": "https://static-cdn.jtvnw.net/jtv_user_pictures/f28fd322-74e1-4bda-88a5-3d54258336c7-profile_image-300x300.png",
+  "lampkor": "https://static-cdn.jtvnw.net/jtv_user_pictures/47644275-27d6-4ed2-92f0-1e2e61d2f29e-profile_image-300x300.jpeg",
   "larrykernel": "https://static-cdn.jtvnw.net/jtv_user_pictures/2541009d-8c67-4461-b855-476360da996f-profile_image-300x300.png",
   "lawnmowermanjobe": "https://static-cdn.jtvnw.net/jtv_user_pictures/84cb8e20-8f27-42ee-9e97-c11884bbf819-profile_image-300x300.png",
   "leganzar": "https://static-cdn.jtvnw.net/jtv_user_pictures/be5c09be-7366-4698-a02c-c95fd00fc731-profile_image-300x300.png",
@@ -1193,7 +1194,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 44,
+   "count": 45,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1546,7 +1547,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798570285,
+ "generated_at": 1798571100,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -19352,6 +19353,13 @@
     113,
     1790191043,
     "2026-09-23"
+   ]
+  ],
+  "lampkor": [
+   [
+    117,
+    1798570554,
+    "2026-12-29"
    ]
   ],
   "larrykernel": [
@@ -42266,12 +42274,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 7989,
+  "entries": 7990,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798570192,
+  "last_ts": 1798570554,
   "platforms": 39,
-  "viewers": 382
+  "viewers": 383
  },
  "tagline": "Every game you were in the room for."
 }
