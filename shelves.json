@@ -81,6 +81,7 @@
   "diealrdyplz": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e43f1a-9863-4291-8afd-9fc9679d62c4-profile_image-300x300.png",
   "djchibiant": "https://static-cdn.jtvnw.net/jtv_user_pictures/f921c476-26b6-4039-bf01-ff22d2e72855-profile_image-300x300.png",
   "doc_jerriko": "https://static-cdn.jtvnw.net/jtv_user_pictures/4a4732b4-01e6-45d3-9dec-c5e72f4b1ce9-profile_image-300x300.jpeg",
+  "docinho_sweet": "https://static-cdn.jtvnw.net/jtv_user_pictures/965107fd-7308-409d-aa7c-287799a241b8-profile_image-300x300.jpeg",
   "dojimbo": "https://static-cdn.jtvnw.net/jtv_user_pictures/8aba7122-274e-493e-85d4-7c3f58bcebc7-profile_image-300x300.png",
   "donatedstoner": "https://static-cdn.jtvnw.net/jtv_user_pictures/f4fb2923-940b-455a-9721-78e41b2edd7b-profile_image-300x300.png",
   "dook_silver": "https://static-cdn.jtvnw.net/jtv_user_pictures/a41cffb6-de7c-45c8-bc93-6dfd2aeed9df-profile_image-300x300.png",
@@ -347,6 +348,7 @@
   "uhleesuhplays": "https://static-cdn.jtvnw.net/jtv_user_pictures/dde81bec-39c3-4dcf-a84b-8f0b849d7ce5-profile_image-300x300.png",
   "uksagamerz": "https://static-cdn.jtvnw.net/jtv_user_pictures/87957df7-9277-4de2-96cb-668fb4dbe6c2-profile_image-300x300.png",
   "unidentifiedcleaver36": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
+  "unkn0wnerr0r_0": "https://static-cdn.jtvnw.net/jtv_user_pictures/e9964dad-f7ec-46fe-861f-55b4a8584a17-profile_image-300x300.png",
   "vaatirabbit": "https://static-cdn.jtvnw.net/jtv_user_pictures/99afe8f2-30ab-49cf-a1c8-013c36dacee0-profile_image-300x300.png",
   "vanosdelgaia": "https://static-cdn.jtvnw.net/jtv_user_pictures/057c58f2-4dff-4aa9-9920-56e4155c8cf8-profile_image-300x300.png",
   "videogameweekend": "https://static-cdn.jtvnw.net/jtv_user_pictures/f5070b81-b705-400f-869c-712a64c95257-profile_image-300x300.png",
@@ -1196,7 +1198,7 @@
   {
    "art": "art/3do-interactive-multiplayer/lucienne-s-quest.webp",
    "art_kind": "box",
-   "count": 62,
+   "count": 66,
    "platform": "Panasonic 3DO",
    "title": "Lucienne's Quest"
   },
@@ -1549,7 +1551,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798575685,
+ "generated_at": 1798576500,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -9153,6 +9155,13 @@
     "2026-09-04"
    ]
   ],
+  "docinho_sweet": [
+   [
+    117,
+    1798576475,
+    "2026-12-29"
+   ]
+  ],
   "dojimbo": [
    [
     117,
@@ -12819,6 +12828,11 @@
    ]
   ],
   "gamepandaplays": [
+   [
+    117,
+    1798576354,
+    "2026-12-29"
+   ],
    [
     164,
     1797608483,
@@ -24306,6 +24320,11 @@
    ]
   ],
   "neiloch": [
+   [
+    117,
+    1798575991,
+    "2026-12-29"
+   ],
    [
     11,
     1797275078,
@@ -40831,6 +40850,13 @@
     "2026-09-21"
    ]
   ],
+  "unkn0wnerr0r_0": [
+   [
+    117,
+    1798576354,
+    "2026-12-29"
+   ]
+  ],
   "vaatirabbit": [
    [
     117,
@@ -42365,12 +42391,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8007,
+  "entries": 8011,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798575267,
+  "last_ts": 1798576475,
   "platforms": 39,
-  "viewers": 385
+  "viewers": 387
  },
  "tagline": "Every game you were in the room for."
 }
