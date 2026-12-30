@@ -121,6 +121,7 @@
   "ghostmilkdx": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f8fb79d-6ddc-4067-9469-0acf64c3051c-profile_image-300x300.jpeg",
   "ginger_tech_": "https://static-cdn.jtvnw.net/jtv_user_pictures/38f41b8d-d71a-438b-b7e8-f2740c1e1ff8-profile_image-300x300.png",
   "glytchgames": "https://static-cdn.jtvnw.net/jtv_user_pictures/74a088b9-4533-4bb5-8a6a-defdcfc31d96-profile_image-300x300.png",
+  "godofzig": "https://static-cdn.jtvnw.net/jtv_user_pictures/1ffe8b38-7e00-4370-8bb0-3f82b4043b90-profile_image-300x300.png",
   "gogogamer182": "https://static-cdn.jtvnw.net/jtv_user_pictures/667e1f7b-9d4d-40f6-95da-80459c7d3fd9-profile_image-300x300.jpeg",
   "going_weast": "https://static-cdn.jtvnw.net/jtv_user_pictures/4692eb38-ac7c-4f78-8b1d-5c8453118946-profile_image-300x300.png",
   "goliath83_": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad0fe3c2-0f16-4f0d-8d44-2866f09340d8-profile_image-300x300.png",
@@ -692,7 +693,7 @@
   {
    "art": "art/sony-playstation-2/final-fantasy-xi-online.webp",
    "art_kind": "box",
-   "count": 118,
+   "count": 119,
    "platform": "Sony PlayStation 2",
    "title": "Final Fantasy XI Online"
   },
@@ -1605,7 +1606,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798595485,
+ "generated_at": 1798596685,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -14247,6 +14248,13 @@
     57,
     1788197811,
     "2026-08-31"
+   ]
+  ],
+  "godofzig": [
+   [
+    42,
+    1798596302,
+    "2026-12-29"
    ]
   ],
   "gogogamer182": [
@@ -44183,12 +44191,12 @@
   "art_box": 172,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8351,
+  "entries": 8352,
   "first_ts": 1788197811,
   "games": 173,
-  "last_ts": 1798595093,
+  "last_ts": 1798596302,
   "platforms": 40,
-  "viewers": 406
+  "viewers": 407
  },
  "tagline": "Every game you were in the room for."
 }
