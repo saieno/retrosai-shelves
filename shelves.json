@@ -478,7 +478,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 169,
+   "count": 170,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1643,7 +1643,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798656900,
+ "generated_at": 1798658100,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -4677,6 +4677,11 @@
    ]
   ],
   "bigkangsley": [
+   [
+    11,
+    1798657983,
+    "2026-12-30"
+   ],
    [
     40,
     1798592376,
@@ -45369,10 +45374,10 @@
   "art_box": 177,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8579,
+  "entries": 8580,
   "first_ts": 1788197811,
   "games": 178,
-  "last_ts": 1798656292,
+  "last_ts": 1798657983,
   "platforms": 41,
   "viewers": 410
  },
