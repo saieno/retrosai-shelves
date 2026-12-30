@@ -479,7 +479,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 163,
+   "count": 165,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1354,7 +1354,7 @@
   {
    "art": "art/nec-pc-fx/return-to-zork.webp",
    "art_kind": "box",
-   "count": 32,
+   "count": 33,
    "platform": "NEC PC-FX",
    "title": "Return to Zork"
   },
@@ -1637,7 +1637,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798651065,
+ "generated_at": 1798652100,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -6140,6 +6140,11 @@
   ],
   "charmion_": [
    [
+    11,
+    1798651299,
+    "2026-12-30"
+   ],
+   [
     136,
     1798650911,
     "2026-12-30"
@@ -6344,6 +6349,11 @@
    ]
   ],
   "conan9287": [
+   [
+    11,
+    1798651299,
+    "2026-12-30"
+   ],
    [
     136,
     1798650911,
@@ -37541,6 +37551,11 @@
   ],
   "stinkyminkie": [
    [
+    136,
+    1798651221,
+    "2026-12-30"
+   ],
+   [
     13,
     1798580348,
     "2026-12-29"
@@ -45158,10 +45173,10 @@
   "art_box": 176,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8538,
+  "entries": 8541,
   "first_ts": 1788197811,
   "games": 177,
-  "last_ts": 1798650979,
+  "last_ts": 1798651299,
   "platforms": 41,
   "viewers": 410
  },
