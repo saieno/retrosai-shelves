@@ -1262,7 +1262,7 @@
   {
    "art": "art/nintendo-gamecube/the-legend-of-zelda-the-wind-waker.webp",
    "art_kind": "box",
-   "count": 63,
+   "count": 67,
    "platform": "Nintendo GameCube",
    "title": "The Legend of Zelda: The Wind Waker"
   },
@@ -1643,7 +1643,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798658865,
+ "generated_at": 1798659900,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -4884,6 +4884,11 @@
    ]
   ],
   "blackramgxgaming": [
+   [
+    123,
+    1798658949,
+    "2026-12-30"
+   ],
    [
     11,
     1797439183,
@@ -9602,6 +9607,11 @@
   ],
   "derpytater143": [
    [
+    123,
+    1798659070,
+    "2026-12-30"
+   ],
+   [
     136,
     1798598101,
     "2026-12-29"
@@ -10058,6 +10068,11 @@
    ]
   ],
   "dojimbo": [
+   [
+    123,
+    1798659311,
+    "2026-12-30"
+   ],
    [
     13,
     1798574783,
@@ -45178,6 +45193,11 @@
   ],
   "yoloswagginsyo": [
    [
+    123,
+    1798659190,
+    "2026-12-30"
+   ],
+   [
     43,
     1798586200,
     "2026-12-29"
@@ -45504,10 +45524,10 @@
   "art_box": 177,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8606,
+  "entries": 8610,
   "first_ts": 1788197811,
   "games": 178,
-  "last_ts": 1798658587,
+  "last_ts": 1798659311,
   "platforms": 41,
   "viewers": 410
  },
