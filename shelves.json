@@ -133,6 +133,7 @@
   "happystevesix": "https://static-cdn.jtvnw.net/jtv_user_pictures/54565a2c-350f-469e-aa1d-7192b4ef3fd9-profile_image-300x300.png",
   "harmphrey": "https://static-cdn.jtvnw.net/jtv_user_pictures/452fcb56-6a02-43b0-a69f-cd4d473e378b-profile_image-300x300.png",
   "harold_the_hatter": "https://static-cdn.jtvnw.net/jtv_user_pictures/b2f0bf5a-e6e5-4950-96ef-006fca0c704a-profile_image-300x300.png",
+  "heflewthecoop_": "https://static-cdn.jtvnw.net/jtv_user_pictures/d25c7923-7546-495a-b431-f2ba4a4f06e9-profile_image-300x300.png",
   "henryhjr": "https://static-cdn.jtvnw.net/jtv_user_pictures/089f12d2-92df-45c6-9363-c7429b500133-profile_image-300x300.jpeg",
   "heroxherotv": "https://static-cdn.jtvnw.net/jtv_user_pictures/e9dcdabf-547a-4b20-9cc6-eabc1fcf573b-profile_image-300x300.png",
   "heyitsmetonid": "https://static-cdn.jtvnw.net/jtv_user_pictures/d99a896c-2e88-4892-9406-b503aa1cf47a-profile_image-300x300.png",
@@ -373,6 +374,7 @@
   "x33843": "https://static-cdn.jtvnw.net/jtv_user_pictures/3e11fe45-7f0d-4fb2-962d-a5644a0995d9-profile_image-300x300.png",
   "xaertes": "https://static-cdn.jtvnw.net/jtv_user_pictures/27b7ba94-4e48-4de1-b73a-cac1232f880c-profile_image-300x300.png",
   "xekard": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6eeec18-ed20-4d93-835b-6abb84dd47c3-profile_image-300x300.png",
+  "xmotherofdestructionx": "https://static-cdn.jtvnw.net/jtv_user_pictures/a2c14367-b435-48f4-88e8-128cda34621d-profile_image-300x300.png",
   "xxxwyliexxx": "https://static-cdn.jtvnw.net/jtv_user_pictures/b49ba757-42cf-4bb7-8042-91a486ae2ecc-profile_image-300x300.png",
   "yaix_03": "https://static-cdn.jtvnw.net/jtv_user_pictures/2df67044-6b5e-412c-8438-22efc6be66f0-profile_image-300x300.jpeg",
   "yanakama07": "https://static-cdn.jtvnw.net/jtv_user_pictures/0b0b4d80-11e1-4742-b78b-fe2e57649463-profile_image-300x300.png",
@@ -466,7 +468,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 156,
+   "count": 159,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1561,7 +1563,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798588285,
+ "generated_at": 1798589100,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -1810,6 +1812,11 @@
    ]
   ],
   "annaoh22": [
+   [
+    11,
+    1798588567,
+    "2026-12-29"
+   ],
    [
     46,
     1797874043,
@@ -15469,6 +15476,13 @@
     14,
     1788220091,
     "2026-08-31"
+   ]
+  ],
+  "heflewthecoop_": [
+   [
+    11,
+    1798588930,
+    "2026-12-29"
    ]
   ],
   "henryhjr": [
@@ -42362,6 +42376,13 @@
     "2026-08-31"
    ]
   ],
+  "xmotherofdestructionx": [
+   [
+    11,
+    1798589050,
+    "2026-12-29"
+   ]
+  ],
   "xxxwyliexxx": [
    [
     13,
@@ -42771,12 +42792,12 @@
   "art_box": 167,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8081,
+  "entries": 8084,
   "first_ts": 1788197811,
   "games": 168,
-  "last_ts": 1798588084,
+  "last_ts": 1798589050,
   "platforms": 39,
-  "viewers": 397
+  "viewers": 399
  },
  "tagline": "Every game you were in the room for."
 }
