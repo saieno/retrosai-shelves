@@ -692,7 +692,7 @@
   {
    "art": "art/sony-playstation-2/final-fantasy-xi-online.webp",
    "art_kind": "box",
-   "count": 117,
+   "count": 118,
    "platform": "Sony PlayStation 2",
    "title": "Final Fantasy XI Online"
   },
@@ -1605,7 +1605,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798594500,
+ "generated_at": 1798595485,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -42528,6 +42528,11 @@
   ],
   "unkn0wnerr0r_0": [
    [
+    42,
+    1798595093,
+    "2026-12-29"
+   ],
+   [
     11,
     1798586835,
     "2026-12-29"
@@ -44178,10 +44183,10 @@
   "art_box": 172,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8350,
+  "entries": 8351,
   "first_ts": 1788197811,
   "games": 173,
-  "last_ts": 1798594489,
+  "last_ts": 1798595093,
   "platforms": 40,
   "viewers": 406
  },
