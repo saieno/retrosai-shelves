@@ -215,6 +215,7 @@
   "meetthecheater": "https://static-cdn.jtvnw.net/jtv_user_pictures/73522bab-26d0-44e9-b88c-82d852e739cb-profile_image-300x300.png",
   "michelleeeyx": "https://static-cdn.jtvnw.net/jtv_user_pictures/69a8bda0-d693-4a31-a64e-c8829ce0a890-profile_image-300x300.png",
   "midnastwilightprince": "https://static-cdn.jtvnw.net/jtv_user_pictures/12d4c6e7-0f1c-4688-9a9b-4c1e868e7b83-profile_image-300x300.png",
+  "midnight_inoz": "https://static-cdn.jtvnw.net/jtv_user_pictures/e437864d-01e8-48fd-93c8-c2eef3cac689-profile_image-300x300.png",
   "millhouse1119": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d17ba97-cd12-4b7c-ab3b-262e3b02e7ff-profile_image-300x300.jpeg",
   "mistressmercy": "https://static-cdn.jtvnw.net/jtv_user_pictures/25fc0829-4ce0-4d9f-a303-bbe02beb8ae4-profile_image-300x300.jpeg",
   "mistyrosey": "https://static-cdn.jtvnw.net/jtv_user_pictures/7044e01a-ba3b-4b94-bc57-c598348563e0-profile_image-300x300.png",
@@ -691,7 +692,7 @@
   {
    "art": "art/sony-playstation-2/final-fantasy-xi-online.webp",
    "art_kind": "box",
-   "count": 115,
+   "count": 117,
    "platform": "Sony PlayStation 2",
    "title": "Final Fantasy XI Online"
   },
@@ -1604,7 +1605,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798593685,
+ "generated_at": 1798594500,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -23083,6 +23084,13 @@
     "2026-12-14"
    ]
   ],
+  "midnight_inoz": [
+   [
+    42,
+    1798594248,
+    "2026-12-29"
+   ]
+  ],
   "millhouse1119": [
    [
     102,
@@ -25801,6 +25809,11 @@
    ]
   ],
   "norskbriar": [
+   [
+    42,
+    1798594489,
+    "2026-12-29"
+   ],
    [
     13,
     1798569946,
@@ -44165,12 +44178,12 @@
   "art_box": 172,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8348,
+  "entries": 8350,
   "first_ts": 1788197811,
   "games": 173,
-  "last_ts": 1798593276,
+  "last_ts": 1798594489,
   "platforms": 40,
-  "viewers": 405
+  "viewers": 406
  },
  "tagline": "Every game you were in the room for."
 }
