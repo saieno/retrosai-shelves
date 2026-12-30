@@ -105,7 +105,7 @@
   "eternalarcade": "https://static-cdn.jtvnw.net/jtv_user_pictures/43f1ddaa-0058-40a6-8261-922178df91f3-profile_image-300x300.png",
   "fenanigans": "https://static-cdn.jtvnw.net/jtv_user_pictures/1506d773-eea3-43a1-aa13-95bb9dfb9020-profile_image-300x300.png",
   "finneasfire": "https://static-cdn.jtvnw.net/jtv_user_pictures/473d0be8-96f6-449e-920e-1a03745f1de6-profile_image-300x300.png",
-  "fitness__guru": "https://static-cdn.jtvnw.net/jtv_user_pictures/917a0218-aa82-468c-9817-b491e4cbfcf6-profile_image-300x300.jpeg",
+  "fitness__guru": "https://static-cdn.jtvnw.net/jtv_user_pictures/c77a54ef-a55b-4631-9c7a-b414db4c08d5-profile_image-300x300.jpeg",
   "flyingdutchmanmario": "https://static-cdn.jtvnw.net/jtv_user_pictures/e8a4f2eb-ee18-4671-86db-b7ce1b72c9ba-profile_image-300x300.png",
   "fronzel": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2e80f34fedf400f-profile_image-300x300.png",
   "fruhara": "https://static-cdn.jtvnw.net/jtv_user_pictures/bd7da076-c588-469e-842c-3bb90b49f7d3-profile_image-300x300.png",
@@ -142,7 +142,6 @@
   "heroxherotv": "https://static-cdn.jtvnw.net/jtv_user_pictures/e9dcdabf-547a-4b20-9cc6-eabc1fcf573b-profile_image-300x300.png",
   "heyitsmetonid": "https://static-cdn.jtvnw.net/jtv_user_pictures/d99a896c-2e88-4892-9406-b503aa1cf47a-profile_image-300x300.png",
   "hofnpopper": "https://static-cdn.jtvnw.net/jtv_user_pictures/e52813bc-6104-444a-b9d3-c2cc2827afac-profile_image-300x300.png",
-  "holidayroadwarrior": "https://static-cdn.jtvnw.net/jtv_user_pictures/430521d6-fb15-4122-854f-67d8698c3797-profile_image-300x300.png",
   "hu_flung_dapooh_73": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0cc0c33-1c93-470b-8b8d-a236e84baf68-profile_image-300x300.png",
   "iamjenthefriend": "https://static-cdn.jtvnw.net/jtv_user_pictures/64c79fe7-ff5b-4f6d-9b93-caaf6b4b2c20-profile_image-300x300.png",
   "iamsamyysweetheart": "https://static-cdn.jtvnw.net/jtv_user_pictures/ae3b2dbd-15cd-4ffa-9bad-35f588fcf6a3-profile_image-300x300.jpeg",
@@ -479,7 +478,7 @@
   {
    "art": "art/nintendo-switch/the-legend-of-zelda-ocarina-of-time.webp",
    "art_kind": "box",
-   "count": 168,
+   "count": 169,
    "platform": "Nintendo Switch",
    "title": "The Legend of Zelda: Ocarina of Time"
   },
@@ -1644,7 +1643,7 @@
    "title": "Whirlo"
   }
  ],
- "generated_at": 1798655865,
+ "generated_at": 1798656900,
  "page": "shelf",
  "page_size": 60,
  "shelves": {
@@ -1728,6 +1727,11 @@
    ]
   ],
   "abbeweg": [
+   [
+    11,
+    1798656292,
+    "2026-12-30"
+   ],
    [
     35,
     1789165403,
@@ -45365,10 +45369,10 @@
   "art_box": 177,
   "art_cart": 0,
   "art_none": 1,
-  "entries": 8578,
+  "entries": 8579,
   "first_ts": 1788197811,
   "games": 178,
-  "last_ts": 1798655688,
+  "last_ts": 1798656292,
   "platforms": 41,
   "viewers": 410
  },
